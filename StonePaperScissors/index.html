@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>rock paper scissors</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="game">
+
+<h2>rock paper scissors</h2>
+
+<div class="choices">
+
+    <div class="choice" onclick="play('stone')">
+        <svg viewBox="0 0 24 24" fill="#555">
+            <path d="M12 2C7 2 3 6 3 11c0 5.25 3.75 9 9 9s9-3.75 9-9c0-5-4-9-9-9z"/>
+        </svg>
+    </div>
+
+    <div class="choice" onclick="play('paper')">
+        <svg viewBox="0 0 24 24" fill="#4a90e2">
+            <path d="M6 2h9l5 5v15H6z"/>
+        </svg>
+    </div>
+
+    <div class="choice" onclick="play('scissors')">
+        <svg viewBox="0 0 24 24" fill="#e94e77">
+            <path d="M9.64 7.64a3 3 0 1 0-4.28 4.2l3.64 3.64-3.64 3.64a3 3 0 1 0 4.28 4.2l3.36-3.36 3.36 3.36a3 3 0 1 0 4.28-4.2l-3.64-3.64 3.64-3.64a3 3 0 1 0-4.28-4.2L12 12z"/>
+        </svg>
+    </div>
+
+</div>
+
+<div class="result" id="result">
+    choose your move
+</div>
+
+</div>
+<script src="index.js"></script>
+</body>
+</html>
+
